@@ -193,7 +193,23 @@
                         Remplissez les informations ci-dessous.
                     </p>
 
-                    <form action="#" method="POST" class="space-y-5">
+                    <form
+                        id="contact-form"
+                        name="contact"
+                        method="POST"
+                        action="/contact.html"
+                        data-netlify="true"
+                        netlify-honeypot="bot-field"
+                        class="space-y-5"
+                    >
+                        <input type="hidden" name="form-name" value="contact">
+
+                        <p class="hidden">
+                            <label>
+                                Ne remplissez pas ce champ :
+                                <input name="bot-field">
+                            </label>
+                        </p>
 
                         <div>
                             <label for="name" class="mb-2 block text-sm font-medium text-[#0B1F3A]">Nom complet</label>
@@ -224,7 +240,7 @@
                             <span class="pointer-events-none absolute inset-y-0 -left-[120%] w-3/5 -skew-x-12 bg-gradient-to-r from-transparent via-white/50 to-transparent transition-all duration-700 group-hover:left-[140%]"></span>
                             Envoyer le message
                         </button>
-
+                        <p id="form-message" class="mt-4 text-sm font-medium" role="status" aria-live="polite"></p>
                     </form>
 
                 </div>
@@ -295,20 +311,7 @@
 
     
     <script>
-        // ================= FORMULAIRE =================
 
-        const contactForm = document.querySelector('#contact-form')
-        const formMessage = document.querySelector('#form-message')
-
-        contactForm.addEventListener('submit', (event) => {
-
-            event.preventDefault()
-
-            formMessage.textContent = 'Merci ! Le formulaire est prêt, mais son envoi doit encore être configuré.'
-
-            contactForm.reset()
-
-        })
     </script>
 </body>
 </html>
