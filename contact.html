@@ -311,7 +311,20 @@
 
     
     <script>
+            // ================= FORMULAIRE =================
 
+            const contactForm = document.querySelector('#contact-form')
+            const formMessage = document.querySelector('#form-message')
+
+            contactForm.addEventListener('submit', (event) => {
+
+                event.preventDefault()
+
+                formMessage.textContent = 'Merci ! Le formulaire est prêt, mais son envoi doit encore être configuré.'
+
+                contactForm.reset()
+
+            })
     </script>
 </body>
 </html>
