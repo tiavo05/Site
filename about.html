@@ -27,96 +27,118 @@
 <body class="bg-white font-['Inter',system-ui,sans-serif] text-[#1B2A41] antialiased [&_h1]:font-['Playfair_Display',Georgia,serif] [&_h2]:font-['Playfair_Display',Georgia,serif] [&_h3]:font-['Playfair_Display',Georgia,serif]">
 
     <!-- ================= NAVBAR ================= -->
-    <header id="site-header" data-reveal="down"
-            class="sticky top-0 z-50 border-b border-[#E6E1D5] bg-white/90 backdrop-blur-md transition-all duration-700">
+    <header id="site-header"
+        class="sticky top-0 z-50 border-b border-[#B9975A]/30 bg-white/95 backdrop-blur-md transition-all duration-300">
 
-        <nav id="site-nav" class="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 transition-all duration-300">
+        <nav id="site-nav"
+            class="mx-auto flex max-w-[1400px] items-center justify-between gap-6 px-5 py-3 transition-all duration-300">
 
-            <a href="index.html" class="font-['Playfair_Display',Georgia,serif] text-2xl font-bold text-[#0B1F3A] transition-opacity duration-300 hover:opacity-80">
-                Simple Site<span class="inline-block animate-pulse text-[#B8975A]">.</span>
+            <!-- LOGO -->
+            <a href="index.html" class="flex shrink-0 items-center">
+                <img
+                    src="./src/site/hr-law-firm-logo.png"
+                    alt="HR LAW FIRM"
+                    class="h-auto w-[230px] object-contain md:w-[320px]"
+                >
             </a>
 
-            <!-- Menu desktop -->
-            <ul class="hidden items-center gap-8 text-sm font-medium lg:flex">
-                <li data-reveal="down" data-delay="250" class="transition-all duration-700">
+            <!-- MENU DESKTOP -->
+            <ul class="hidden items-center gap-7 text-sm font-medium lg:flex">
+
+                <li>
                     <a href="index.html" data-spy="accueil"
-                       class="relative inline-block text-[#0B1F3A] transition-colors duration-300 after:absolute after:-bottom-1.5 after:left-0 after:h-0.5 after:w-full after:origin-left after:scale-x-100 after:bg-[#B8975A] after:transition-transform after:duration-300 hover:text-[#0B1F3A] hover:after:scale-x-100">Accueil</a>
+                        class="relative inline-block text-[#001A3E] after:absolute after:-bottom-2 after:left-0 after:h-0.5 after:w-full after:bg-[#B9975A]">
+                        Accueil
+                    </a>
                 </li>
-                <li data-reveal="down" data-delay="350" class="transition-all duration-700">
+
+                <li>
                     <a href="about.html" data-spy="about"
-                       class="relative inline-block text-[#5B6678] transition-colors duration-300 after:absolute after:-bottom-1.5 after:left-0 after:h-0.5 after:w-full after:origin-left after:scale-x-0 after:bg-[#B8975A] after:transition-transform after:duration-300 hover:text-[#0B1F3A] hover:after:scale-x-100">À propos</a>
+                        class="relative inline-block text-[#5B6678] transition-colors hover:text-[#B9975A]">
+                        À propos
+                    </a>
                 </li>
-                <li data-reveal="down" data-delay="450" class="transition-all duration-700">
+
+                <li>
                     <a href="services.html" data-spy="services"
-                       class="relative inline-block text-[#5B6678] transition-colors duration-300 after:absolute after:-bottom-1.5 after:left-0 after:h-0.5 after:w-full after:origin-left after:scale-x-0 after:bg-[#B8975A] after:transition-transform after:duration-300 hover:text-[#0B1F3A] hover:after:scale-x-100">Services</a>
+                        class="relative inline-block text-[#5B6678] transition-colors hover:text-[#B9975A]">
+                        Domaines d'expertise
+                    </a>
                 </li>
-                <li data-reveal="down" data-delay="550" class="transition-all duration-700">
+
+                <li>
                     <a href="equipe.html" data-spy="equipe"
-                       class="relative inline-block text-[#5B6678] transition-colors duration-300 after:absolute after:-bottom-1.5 after:left-0 after:h-0.5 after:w-full after:origin-left after:scale-x-0 after:bg-[#B8975A] after:transition-transform after:duration-300 hover:text-[#0B1F3A] hover:after:scale-x-100">Équipe</a>
+                        class="relative inline-block text-[#5B6678] transition-colors hover:text-[#B9975A]">
+                        Équipe
+                    </a>
                 </li>
-                <li data-reveal="down" data-delay="650" class="transition-all duration-700">
+
+                <li>
                     <a href="contact.html" data-spy="contact"
-                       class="relative inline-block text-[#5B6678] transition-colors duration-300 after:absolute after:-bottom-1.5 after:left-0 after:h-0.5 after:w-full after:origin-left after:scale-x-0 after:bg-[#B8975A] after:transition-transform after:duration-300 hover:text-[#0B1F3A] hover:after:scale-x-100">Contact</a>
+                        class="relative inline-block text-[#5B6678] transition-colors hover:text-[#B9975A]">
+                        Contact
+                    </a>
                 </li>
+
             </ul>
 
-            <!-- Bouton desktop -->
-            <div data-reveal="down" data-delay="800" class="hidden transition-all duration-700 lg:block">
+            <!-- BOUTON RENDEZ-VOUS -->
+            <div class="hidden lg:block">
                 <a href="contact.html"
-                   class="group relative inline-block overflow-hidden rounded-lg bg-gradient-to-br from-[#D9BF8A] to-[#B8975A] px-5 py-3 font-semibold text-[#0B1F3A] shadow-[0_10px_24px_-12px_rgba(184,151,90,0.9)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_18px_30px_-12px_rgba(184,151,90,1)]">
-                    <span class="pointer-events-none absolute inset-y-0 -left-[120%] w-3/5 -skew-x-12 bg-gradient-to-r from-transparent via-white/50 to-transparent transition-all duration-700 group-hover:left-[140%]"></span>
+                    class="inline-flex items-center justify-center rounded-lg bg-[#B9975A] px-5 py-3 text-sm font-semibold text-[#001A3E] shadow-md transition-all duration-300 hover:-translate-y-1 hover:bg-[#A98548]">
                     Prendre rendez-vous
+                    <span class="ml-2">→</span>
                 </a>
             </div>
 
-            <!-- Bouton burger (mobile) -->
+            <!-- MENU MOBILE -->
             <button id="menu-btn"
-                    type="button"
-                    aria-label="Ouvrir le menu"
-                    aria-expanded="false"
-                    class="p-2 text-[#0B1F3A] transition-all duration-300 hover:scale-110 hover:text-[#8F6F35] lg:hidden">
-                <svg class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+                type="button"
+                aria-label="Ouvrir le menu"
+                aria-expanded="false"
+                aria-controls="mobile-menu"
+                class="rounded-lg p-2 text-[#001A3E] transition hover:bg-[#F7F5F0] lg:hidden">
+
+                <svg class="h-7 w-7" fill="none" stroke="currentColor"
+                    stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round"
+                        d="M4 6h16M4 12h16M4 18h16"/>
                 </svg>
             </button>
 
         </nav>
 
-        <!-- Menu mobile -->
-        <div id="mobile-menu" class="hidden border-t border-[#E6E1D5] bg-white lg:hidden">
-            <ul class="space-y-4 px-6 py-4 text-sm font-medium">
-                <li class="transition-all duration-500">
-                    <a href="index.html" data-spy="accueil"
-                       class="relative inline-block text-[#0B1F3A] transition-colors duration-300 after:absolute after:-bottom-1.5 after:left-0 after:h-0.5 after:w-full after:origin-left after:scale-x-100 after:bg-[#B8975A] after:transition-transform after:duration-300 hover:text-[#0B1F3A]">Accueil</a>
-                </li>
-                <li class="transition-all duration-500">
-                    <a href="about.html" data-spy="about"
-                       class="relative inline-block text-[#5B6678] transition-colors duration-300 after:absolute after:-bottom-1.5 after:left-0 after:h-0.5 after:w-full after:origin-left after:scale-x-0 after:bg-[#B8975A] after:transition-transform after:duration-300 hover:text-[#0B1F3A]">À propos</a>
-                </li>
-                <li class="transition-all duration-500">
-                    <a href="services.html" data-spy="services"
-                       class="relative inline-block text-[#5B6678] transition-colors duration-300 after:absolute after:-bottom-1.5 after:left-0 after:h-0.5 after:w-full after:origin-left after:scale-x-0 after:bg-[#B8975A] after:transition-transform after:duration-300 hover:text-[#0B1F3A]">Services</a>
-                </li>
-                <li class="transition-all duration-500">
-                    <a href="equipe.html" data-spy="equipe"
-                       class="relative inline-block text-[#5B6678] transition-colors duration-300 after:absolute after:-bottom-1.5 after:left-0 after:h-0.5 after:w-full after:origin-left after:scale-x-0 after:bg-[#B8975A] after:transition-transform after:duration-300 hover:text-[#0B1F3A]">Équipe</a>
-                </li>
-                <li class="transition-all duration-500">
-                    <a href="contact.html" data-spy="contact"
-                       class="relative inline-block text-[#5B6678] transition-colors duration-300 after:absolute after:-bottom-1.5 after:left-0 after:h-0.5 after:w-full after:origin-left after:scale-x-0 after:bg-[#B8975A] after:transition-transform after:duration-300 hover:text-[#0B1F3A]">Contact</a>
-                </li>
-                <li class="transition-all duration-500">
+        <!-- MENU MOBILE -->
+        <div id="mobile-menu"
+            class="hidden border-t border-[#B9975A]/30 bg-white lg:hidden">
+
+            <ul class="space-y-4 px-6 py-6 text-sm font-medium">
+
+                <li><a href="index.html" class="block text-[#001A3E]">Accueil</a></li>
+
+                <li><a href="about.html" class="block text-[#5B6678] hover:text-[#B9975A]">À propos</a></li>
+
+                <li><a href="services.html" class="block text-[#5B6678] hover:text-[#B9975A]">Domaines d'expertise</a></li>
+
+                <li><a href="equipe.html" class="block text-[#5B6678] hover:text-[#B9975A]">Équipe</a></li>
+
+                <li><a href="contact.html" class="block text-[#5B6678] hover:text-[#B9975A]">Contact</a></li>
+
+                <li>
                     <a href="contact.html"
-                       class="group relative block overflow-hidden rounded-lg bg-gradient-to-br from-[#D9BF8A] to-[#B8975A] px-5 py-3 text-center font-semibold text-[#0B1F3A] shadow-[0_10px_24px_-12px_rgba(184,151,90,0.9)]">
-                        <span class="pointer-events-none absolute inset-y-0 -left-[120%] w-3/5 -skew-x-12 bg-gradient-to-r from-transparent via-white/50 to-transparent transition-all duration-700 group-hover:left-[140%]"></span>
+                        class="block rounded-lg bg-[#B9975A] px-5 py-3 text-center font-semibold text-[#001A3E]">
                         Prendre rendez-vous
                     </a>
                 </li>
+
             </ul>
         </div>
 
-        <!-- Barre de progression du défilement -->
-        <div id="progress" class="absolute -bottom-px left-0 h-0.5 w-0 bg-gradient-to-r from-[#B8975A] to-[#D9BF8A]"></div>
+        <!-- BARRE DE PROGRESSION -->
+        <div id="progress"
+            class="absolute bottom-0 left-0 h-0.5 w-0 bg-[#B9975A]">
+        </div>
+
     </header>
 
     
@@ -240,7 +262,7 @@
 
                     <p class="text-sm">Email : contact@example.com</p>
                     <p class="mt-3 text-sm">Téléphone : +261 00 00 000 00</p>
-                    <p class="mt-3 text-sm">Adresse : Antananarivo, Madagascar</p>
+                    <p class="mt-3 text-sm">Adresse :  Ankorondrano, Antananarivo, Madagascar</p>
                 </div>
 
             </div>
