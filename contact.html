@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth scroll-pt-20">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0B1F3A">
+
+    <title>Site Simple</title>
+    <meta name="description" content="Site Simple vous accompagne avec des services de conseil, d'accompagnement et d'assistance adaptés à vos besoins.">
+
+    <!-- Polices : Inter (texte) + Playfair Display (titres) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <link href="./src/style.css" rel="stylesheet">
+</head>
+
+<!--
+    PALETTE (valeurs utilisées dans les classes Tailwind)
+    Bleu nuit  : #0B1F3A / #13294B / #07152A
+    Or         : #B8975A / #D9BF8A / #8F6F35
+    Ivoire     : #F7F5F0
+    Texte      : #1B2A41 (titres/texte) / #5B6678 (paragraphes)
+-->
+
+<body class="bg-white font-['Inter',system-ui,sans-serif] text-[#1B2A41] antialiased [&_h1]:font-['Playfair_Display',Georgia,serif] [&_h2]:font-['Playfair_Display',Georgia,serif] [&_h3]:font-['Playfair_Display',Georgia,serif]">
+
+    <!-- ================= NAVBAR ================= -->
+    <header id="site-header" data-reveal="down"
+            class="sticky top-0 z-50 border-b border-[#E6E1D5] bg-white/90 backdrop-blur-md transition-all duration-700">
+
+        <nav id="site-nav" class="mx-auto flex max-w-7xl items-center justify-between px-6 py-5 transition-all duration-300">
+
+            <a href="index.html" class="font-['Playfair_Display',Georgia,serif] text-2xl font-bold text-[#0B1F3A] transition-opacity duration-300 hover:opacity-80">
+                Simple Site<span class="inline-block animate-pulse text-[#B8975A]">.</span>
+            </a>
+
+            <!-- Menu desktop -->
+            <ul class="hidden items-center gap-8 text-sm font-medium lg:flex">
+                <li data-reveal="down" data-delay="250" class="transition-all duration-700">
+                    <a href="index.html" data-spy="accueil"
+                       class="relative inline-block text-[#0B1F3A] transition-colors duration-300 after:absolute after:-bottom-1.5 after:left-0 after:h-0.5 after:w-full after:origin-left after:scale-x-100 after:bg-[#B8975A] after:transition-transform after:duration-300 hover:text-[#0B1F3A] hover:after:scale-x-100">Accueil</a>
+                </li>
+                <li data-reveal="down" data-delay="350" class="transition-all duration-700">
+                    <a href="about.html" data-spy="about"
+                       class="relative inline-block text-[#5B6678] transition-colors duration-300 after:absolute after:-bottom-1.5 after:left-0 after:h-0.5 after:w-full after:origin-left after:scale-x-0 after:bg-[#B8975A] after:transition-transform after:duration-300 hover:text-[#0B1F3A] hover:after:scale-x-100">À propos</a>
+                </li>
+                <li data-reveal="down" data-delay="450" class="transition-all duration-700">
+                    <a href="services.html" data-spy="services"
+                       class="relative inline-block text-[#5B6678] transition-colors duration-300 after:absolute after:-bottom-1.5 after:left-0 after:h-0.5 after:w-full after:origin-left after:scale-x-0 after:bg-[#B8975A] after:transition-transform after:duration-300 hover:text-[#0B1F3A] hover:after:scale-x-100">Services</a>
+                </li>
+                <li data-reveal="down" data-delay="550" class="transition-all duration-700">
+                    <a href="equipe.html" data-spy="equipe"
+                       class="relative inline-block text-[#5B6678] transition-colors duration-300 after:absolute after:-bottom-1.5 after:left-0 after:h-0.5 after:w-full after:origin-left after:scale-x-0 after:bg-[#B8975A] after:transition-transform after:duration-300 hover:text-[#0B1F3A] hover:after:scale-x-100">Équipe</a>
+                </li>
+                <li data-reveal="down" data-delay="650" class="transition-all duration-700">
+                    <a href="contact.html" data-spy="contact"
+                       class="relative inline-block text-[#5B6678] transition-colors duration-300 after:absolute after:-bottom-1.5 after:left-0 after:h-0.5 after:w-full after:origin-left after:scale-x-0 after:bg-[#B8975A] after:transition-transform after:duration-300 hover:text-[#0B1F3A] hover:after:scale-x-100">Contact</a>
+                </li>
+            </ul>
+
+            <!-- Bouton desktop -->
+            <div data-reveal="down" data-delay="800" class="hidden transition-all duration-700 lg:block">
+                <a href="contact.html"
+                   class="group relative inline-block overflow-hidden rounded-lg bg-gradient-to-br from-[#D9BF8A] to-[#B8975A] px-5 py-3 font-semibold text-[#0B1F3A] shadow-[0_10px_24px_-12px_rgba(184,151,90,0.9)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_18px_30px_-12px_rgba(184,151,90,1)]">
+                    <span class="pointer-events-none absolute inset-y-0 -left-[120%] w-3/5 -skew-x-12 bg-gradient-to-r from-transparent via-white/50 to-transparent transition-all duration-700 group-hover:left-[140%]"></span>
+                    Prendre rendez-vous
+                </a>
+            </div>
+
+            <!-- Bouton burger (mobile) -->
+            <button id="menu-btn"
+                    type="button"
+                    aria-label="Ouvrir le menu"
+                    aria-expanded="false"
+                    class="p-2 text-[#0B1F3A] transition-all duration-300 hover:scale-110 hover:text-[#8F6F35] lg:hidden">
+                <svg class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+                </svg>
+            </button>
+
+        </nav>
+
+        <!-- Menu mobile -->
+        <div id="mobile-menu" class="hidden border-t border-[#E6E1D5] bg-white lg:hidden">
+            <ul class="space-y-4 px-6 py-4 text-sm font-medium">
+                <li class="transition-all duration-500">
+                    <a href="index.html" data-spy="accueil"
+                       class="relative inline-block text-[#0B1F3A] transition-colors duration-300 after:absolute after:-bottom-1.5 after:left-0 after:h-0.5 after:w-full after:origin-left after:scale-x-100 after:bg-[#B8975A] after:transition-transform after:duration-300 hover:text-[#0B1F3A]">Accueil</a>
+                </li>
+                <li class="transition-all duration-500">
+                    <a href="about.html" data-spy="about"
+                       class="relative inline-block text-[#5B6678] transition-colors duration-300 after:absolute after:-bottom-1.5 after:left-0 after:h-0.5 after:w-full after:origin-left after:scale-x-0 after:bg-[#B8975A] after:transition-transform after:duration-300 hover:text-[#0B1F3A]">À propos</a>
+                </li>
+                <li class="transition-all duration-500">
+                    <a href="services.html" data-spy="services"
+                       class="relative inline-block text-[#5B6678] transition-colors duration-300 after:absolute after:-bottom-1.5 after:left-0 after:h-0.5 after:w-full after:origin-left after:scale-x-0 after:bg-[#B8975A] after:transition-transform after:duration-300 hover:text-[#0B1F3A]">Services</a>
+                </li>
+                <li class="transition-all duration-500">
+                    <a href="equipe.html" data-spy="equipe"
+                       class="relative inline-block text-[#5B6678] transition-colors duration-300 after:absolute after:-bottom-1.5 after:left-0 after:h-0.5 after:w-full after:origin-left after:scale-x-0 after:bg-[#B8975A] after:transition-transform after:duration-300 hover:text-[#0B1F3A]">Équipe</a>
+                </li>
+                <li class="transition-all duration-500">
+                    <a href="contact.html" data-spy="contact"
+                       class="relative inline-block text-[#5B6678] transition-colors duration-300 after:absolute after:-bottom-1.5 after:left-0 after:h-0.5 after:w-full after:origin-left after:scale-x-0 after:bg-[#B8975A] after:transition-transform after:duration-300 hover:text-[#0B1F3A]">Contact</a>
+                </li>
+                <li class="transition-all duration-500">
+                    <a href="contact.html"
+                       class="group relative block overflow-hidden rounded-lg bg-gradient-to-br from-[#D9BF8A] to-[#B8975A] px-5 py-3 text-center font-semibold text-[#0B1F3A] shadow-[0_10px_24px_-12px_rgba(184,151,90,0.9)]">
+                        <span class="pointer-events-none absolute inset-y-0 -left-[120%] w-3/5 -skew-x-12 bg-gradient-to-r from-transparent via-white/50 to-transparent transition-all duration-700 group-hover:left-[140%]"></span>
+                        Prendre rendez-vous
+                    </a>
+                </li>
+            </ul>
+        </div>
+
+        <!-- Barre de progression du défilement -->
+        <div id="progress" class="absolute -bottom-px left-0 h-0.5 w-0 bg-gradient-to-r from-[#B8975A] to-[#D9BF8A]"></div>
+    </header>
+
+    
+<!-- ================= CONTACT ================= -->
+    <section id="contact" class="bg-white py-24">
+        <div class="mx-auto max-w-7xl px-6">
+
+            <div class="grid grid-cols-1 gap-16 md:grid-cols-2">
+
+                <!-- INFOS -->
+                <div data-reveal="left" class="transition-all duration-700">
+
+                    <p class="mb-4 inline-flex items-center gap-3 text-[0.8rem] font-semibold uppercase tracking-[0.2em] text-[#8F6F35] before:h-px before:w-8 before:bg-[#B8975A]">
+                        Contact
+                    </p>
+
+                    <h2 class="text-3xl font-bold leading-tight text-[#0B1F3A] md:text-4xl">
+                        Parlons de votre projet
+                    </h2>
+
+                    <p class="mt-6 leading-relaxed text-[#5B6678]">
+                        Vous avez une question ou souhaitez obtenir
+                        davantage d'informations ?
+                        N'hésitez pas à nous contacter.
+                    </p>
+
+                    <div class="mt-10 space-y-6">
+
+                        <div class="group flex items-start gap-4">
+                            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-[#B8975A]/35 bg-[#B8975A]/15 text-xl text-[#8F6F35] transition-all duration-300 group-hover:-translate-y-0.5 group-hover:scale-105 group-hover:bg-[#B8975A]/25">
+                                📍
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-[#0B1F3A]">Adresse</h3>
+                                <p class="mt-1 text-sm text-[#6B7587]">Antananarivo, Madagascar</p>
+                            </div>
+                        </div>
+
+                        <div class="group flex items-start gap-4">
+                            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-[#B8975A]/35 bg-[#B8975A]/15 text-xl text-[#8F6F35] transition-all duration-300 group-hover:-translate-y-0.5 group-hover:scale-105 group-hover:bg-[#B8975A]/25">
+                                ✉
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-[#0B1F3A]">Email</h3>
+                                <p class="mt-1 text-sm text-[#6B7587]">contact@example.com</p>
+                            </div>
+                        </div>
+
+                        <div class="group flex items-start gap-4">
+                            <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-[#B8975A]/35 bg-[#B8975A]/15 text-xl text-[#8F6F35] transition-all duration-300 group-hover:-translate-y-0.5 group-hover:scale-105 group-hover:bg-[#B8975A]/25">
+                                ☎
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-[#0B1F3A]">Téléphone</h3>
+                                <p class="mt-1 text-sm text-[#6B7587]">+261 00 00 000 00</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- FORMULAIRE -->
+                <div data-reveal="right" data-delay="150"
+                     class="relative overflow-hidden rounded-2xl border border-[#E6E1D5] bg-white p-8 shadow-[0_30px_60px_-36px_rgba(11,31,58,0.45)] transition-all duration-700 md:p-10">
+
+                    <span class="absolute inset-x-0 top-0 h-[3px] animate-[shimmer_5s_linear_infinite] bg-gradient-to-r from-[#B8975A] via-[#D9BF8A] to-[#B8975A] bg-[length:200%_auto] motion-reduce:animate-none"></span>
+
+                    <h3 class="mb-2 text-2xl font-bold text-[#0B1F3A]">
+                        Envoyez-nous un message
+                    </h3>
+
+                    <p class="mb-8 text-sm text-[#6B7587]">
+                        Remplissez les informations ci-dessous.
+                    </p>
+
+                    <form action="#" method="POST" class="space-y-5">
+
+                        <div>
+                            <label for="name" class="mb-2 block text-sm font-medium text-[#0B1F3A]">Nom complet</label>
+                            <input type="text" id="name" name="name" required placeholder="Votre nom"
+                                   class="w-full rounded-lg border border-[#DDD7C8] bg-white px-4 py-3 text-[#1B2A41] outline-none transition-all duration-300 placeholder:text-[#9AA3B2] focus:-translate-y-px focus:border-[#B8975A] focus:ring-4 focus:ring-[#B8975A]/20">
+                        </div>
+
+                        <div>
+                            <label for="email" class="mb-2 block text-sm font-medium text-[#0B1F3A]">Adresse email</label>
+                            <input type="email" id="email" name="email" required placeholder="exemple@email.com"
+                                   class="w-full rounded-lg border border-[#DDD7C8] bg-white px-4 py-3 text-[#1B2A41] outline-none transition-all duration-300 placeholder:text-[#9AA3B2] focus:-translate-y-px focus:border-[#B8975A] focus:ring-4 focus:ring-[#B8975A]/20">
+                        </div>
+
+                        <div>
+                            <label for="subject" class="mb-2 block text-sm font-medium text-[#0B1F3A]">Sujet</label>
+                            <input type="text" id="subject" name="subject" required placeholder="Objet de votre demande"
+                                   class="w-full rounded-lg border border-[#DDD7C8] bg-white px-4 py-3 text-[#1B2A41] outline-none transition-all duration-300 placeholder:text-[#9AA3B2] focus:-translate-y-px focus:border-[#B8975A] focus:ring-4 focus:ring-[#B8975A]/20">
+                        </div>
+
+                        <div>
+                            <label for="message" class="mb-2 block text-sm font-medium text-[#0B1F3A]">Votre message</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Écrivez votre message..."
+                                      class="w-full resize-none rounded-lg border border-[#DDD7C8] bg-white px-4 py-3 text-[#1B2A41] outline-none transition-all duration-300 placeholder:text-[#9AA3B2] focus:-translate-y-px focus:border-[#B8975A] focus:ring-4 focus:ring-[#B8975A]/20"></textarea>
+                        </div>
+
+                        <button type="submit"
+                                class="group relative w-full overflow-hidden rounded-lg bg-gradient-to-br from-[#D9BF8A] to-[#B8975A] py-4 font-semibold text-[#0B1F3A] shadow-[0_10px_24px_-12px_rgba(184,151,90,0.9)] transition-all duration-300 hover:-translate-y-0.5 hover:shadow-[0_18px_30px_-12px_rgba(184,151,90,1)]">
+                            <span class="pointer-events-none absolute inset-y-0 -left-[120%] w-3/5 -skew-x-12 bg-gradient-to-r from-transparent via-white/50 to-transparent transition-all duration-700 group-hover:left-[140%]"></span>
+                            Envoyer le message
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    
+<!-- ================= FOOTER ================= -->
+    <footer id="site-footer"
+            class="relative overflow-hidden bg-[#07152A] text-[#9FAAB9] before:absolute before:left-0 before:top-0 before:h-0.5 before:w-full before:origin-center before:scale-x-0 before:bg-gradient-to-r before:from-transparent before:via-[#B8975A] before:to-transparent before:transition-transform before:duration-[1600ms]">
+
+        <div class="pointer-events-none absolute -bottom-40 -right-32 h-[22rem] w-[22rem] animate-[float_20s_ease-in-out_infinite] rounded-full bg-[#B8975A] opacity-10 blur-[80px] motion-reduce:animate-none"></div>
+
+        <div class="relative z-10 mx-auto max-w-7xl px-6 py-14">
+
+            <div class="grid grid-cols-1 gap-12 md:grid-cols-3">
+
+                <!-- LOGO -->
+                <div data-reveal="up" data-delay="0" class="transition-all duration-700">
+                    <a href="index.html" class="font-['Playfair_Display',Georgia,serif] text-2xl font-bold text-white transition-opacity duration-300 hover:opacity-85">
+                        Site simple<span class="text-[#B8975A]">.</span>
+                    </a>
+
+                    <p class="mt-5 text-sm leading-relaxed">
+                        Des solutions simples et adaptées à vos besoins,
+                        avec une équipe à votre écoute.
+                    </p>
+                </div>
+
+                <!-- NAVIGATION -->
+                <div data-reveal="up" data-delay="150" class="group transition-all duration-700">
+                    <h3 class="relative mb-5 pb-3.5 font-semibold text-white after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-8 after:bg-[#B8975A] after:transition-all after:duration-500 group-hover:after:w-14">
+                        Navigation
+                    </h3>
+
+                    <ul class="space-y-3 text-sm">
+                        <li><a href="index.html" class="inline-block transition-all duration-300 hover:translate-x-1.5 hover:text-[#D9BF8A]">Accueil</a></li>
+                        <li><a href="about.html" class="inline-block transition-all duration-300 hover:translate-x-1.5 hover:text-[#D9BF8A]">À propos</a></li>
+                        <li><a href="services.html" class="inline-block transition-all duration-300 hover:translate-x-1.5 hover:text-[#D9BF8A]">Nos services</a></li>
+                        <li><a href="equipe.html" class="inline-block transition-all duration-300 hover:translate-x-1.5 hover:text-[#D9BF8A]">Équipe</a></li>
+                        <li><a href="contact.html" class="inline-block transition-all duration-300 hover:translate-x-1.5 hover:text-[#D9BF8A]">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- CONTACT -->
+                <div data-reveal="up" data-delay="300" class="group transition-all duration-700">
+                    <h3 class="relative mb-5 pb-3.5 font-semibold text-white after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-8 after:bg-[#B8975A] after:transition-all after:duration-500 group-hover:after:w-14">
+                        Nous contacter
+                    </h3>
+
+                    <p class="text-sm">Email : contact@example.com</p>
+                    <p class="mt-3 text-sm">Téléphone : +261 00 00 000 00</p>
+                    <p class="mt-3 text-sm">Adresse : Antananarivo, Madagascar</p>
+                </div>
+
+            </div>
+
+            <div data-reveal="up" data-delay="200"
+                 class="mt-12 border-t border-white/10 pt-6 text-center text-xs text-[#7F8BA0] transition-all duration-700">
+                © 2026 Site simple. Tous droits réservés.
+            </div>
+
+        </div>
+    </footer>
+
+    
+    <script src="./src/js/script.js" defer></script>
+</body>
+</html>
