@@ -465,28 +465,34 @@
     
 <!-- ================= FOOTER ================= -->
     <footer id="site-footer"
-            class="relative overflow-hidden bg-[#07152A] text-[#9FAAB9] before:absolute before:left-0 before:top-0 before:h-0.5 before:w-full before:origin-center before:scale-x-0 before:bg-gradient-to-r before:from-transparent before:via-[#B8975A] before:to-transparent before:transition-transform before:duration-[1600ms]">
+        class="relative overflow-hidden bg-[#07152A] text-[#9FAAB9]">
 
-        <div class="pointer-events-none absolute -bottom-40 -right-32 h-[22rem] w-[22rem] animate-[float_20s_ease-in-out_infinite] rounded-full bg-[#B8975A] opacity-10 blur-[80px] motion-reduce:animate-none"></div>
+        <div class="pointer-events-none absolute -bottom-40 -right-32 h-[22rem] w-[22rem] rounded-full bg-[#B8975A] opacity-10 blur-[80px]"></div>
 
         <div class="relative z-10 mx-auto max-w-7xl px-6 py-14">
 
             <div class="grid grid-cols-1 gap-12 md:grid-cols-3">
 
-                <!-- LOGO -->
-                <div data-reveal="up" data-delay="0" class="transition-all duration-700">
-                    <a href="index.html" class="font-['Playfair_Display',Georgia,serif] text-2xl font-bold text-white transition-opacity duration-300 hover:opacity-85">
-                        Site simple<span class="text-[#B8975A]">.</span>
+                <!-- IDENTITÉ -->
+                <div data-reveal="up">
+
+                    <a href="index.html" class="inline-block">
+                        <img
+                            src="./src/site/hr-law-firm-logo.png"
+                            alt="HR LAW FIRM"
+                            class="w-64 max-w-full object-contain brightness-0 invert">
                     </a>
 
-                    <p class="mt-5 text-sm leading-relaxed">
-                        Des solutions simples et adaptées à vos besoins,
-                        avec une équipe à votre écoute.
+                    <p class="mt-5 max-w-sm text-sm leading-relaxed">
+                        Cabinet Juridique & Conseil.
+                        Sécuriser les droits. Défendre les intérêts.
+                        Agir efficacement.
                     </p>
                 </div>
 
                 <!-- NAVIGATION -->
-                <div data-reveal="up" data-delay="150" class="group transition-all duration-700">
+                <div data-reveal="up" data-delay="150" class="group">
+
                     <h3 class="relative mb-5 pb-3.5 font-semibold text-white after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-8 after:bg-[#B8975A] after:transition-all after:duration-500 group-hover:after:w-14">
                         Navigation
                     </h3>
@@ -494,28 +500,50 @@
                     <ul class="space-y-3 text-sm">
                         <li><a href="index.html" class="inline-block transition-all duration-300 hover:translate-x-1.5 hover:text-[#D9BF8A]">Accueil</a></li>
                         <li><a href="about.html" class="inline-block transition-all duration-300 hover:translate-x-1.5 hover:text-[#D9BF8A]">À propos</a></li>
-                        <li><a href="services.html" class="inline-block transition-all duration-300 hover:translate-x-1.5 hover:text-[#D9BF8A]">Nos services</a></li>
+                        <li><a href="services.html" class="inline-block transition-all duration-300 hover:translate-x-1.5 hover:text-[#D9BF8A]">Domaines d'expertise</a></li>
                         <li><a href="equipe.html" class="inline-block transition-all duration-300 hover:translate-x-1.5 hover:text-[#D9BF8A]">Équipe</a></li>
                         <li><a href="contact.html" class="inline-block transition-all duration-300 hover:translate-x-1.5 hover:text-[#D9BF8A]">Contact</a></li>
                     </ul>
                 </div>
 
-                <!-- CONTACT -->
-                <div data-reveal="up" data-delay="300" class="group transition-all duration-700">
+                <!-- COORDONNÉES -->
+                <div data-reveal="up" data-delay="300" class="group">
+
                     <h3 class="relative mb-5 pb-3.5 font-semibold text-white after:absolute after:bottom-0 after:left-0 after:h-0.5 after:w-8 after:bg-[#B8975A] after:transition-all after:duration-500 group-hover:after:w-14">
                         Nous contacter
                     </h3>
 
-                    <p class="text-sm">Email : contact@example.com</p>
-                    <p class="mt-3 text-sm">Téléphone : +261 00 00 000 00</p>
-                    <p class="mt-3 text-sm">Adresse : Ankorondrano, Antananarivo, Madagascar</p>
+                    <ul class="space-y-4 text-sm">
+
+                        <li>
+                            <a href="mailto:secretariat.juridique@hrlaw.mg"
+                            class="transition-colors hover:text-[#D9BF8A]">
+                                secretariat.juridique@hrlaw.mg
+                            </a>
+                        </li>
+
+                        <li>
+                            <a href="tel:+261320580740"
+                            class="transition-colors hover:text-[#D9BF8A]">
+                                +261 32 05 807 40
+                            </a>
+                        </li>
+
+                        <li class="leading-relaxed">
+                            90 Rue Ravoninahitrarivo,<br>
+                            Ankorondrano, Antananarivo 101,<br>
+                            Madagascar.
+                        </li>
+
+                    </ul>
                 </div>
 
             </div>
 
-            <div data-reveal="up" data-delay="200"
-                 class="mt-12 border-t border-white/10 pt-6 text-center text-xs text-[#7F8BA0] transition-all duration-700">
-                © 2026 Site simple. Tous droits réservés.
+            <!-- COPYRIGHT -->
+            <div class="mt-12 border-t border-white/10 pt-6 text-center text-xs text-[#7F8BA0]">
+                © 2026 HR LAW FIRM — Cabinet Juridique & Conseil.
+                Tous droits réservés.
             </div>
 
         </div>
